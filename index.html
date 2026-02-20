@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Nome do Seu Restaurante] - Sushi Premium Delivery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- AOS para animações de scroll -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <!-- LOGO BANDEIRA -->
+      <div class="logo-animated-wrapper">
+        <div class="animated-logo-container" id="animatedLogo">
+          <div class="logo-fabric-effect">
+            <!-- LOGO COM FUNDO TRANSPARENTE -->
+            <img
+              src="https://innerplay-media03-sa-production.s3.amazonaws.com/o/52406b82-8b23-42bc-943a-218a69e1b8a4/d/14ccd0df-fff7-4d4b-bba8-863c89f0de93/gpt_image_output_final.png?response-content-type=image%2Fpng&AWSAccessKeyId=AKIAQT3364IC6V6QDPWG&Signature=EyDHdQQOGnW6ReZknM4XmjaF1nY%3D&Expires=1771682451"
+              alt="Sushi em Kanji Logo"
+              class="main-logo-image"
+            >
+          </div>
+          <!-- NOME DA EMPRESA ABAIXO DA BANDEIRA -->
+          <div class="logo-company-name">
+            [Nome da Empresa]
+          </div>
+        </div>
+      </div>
+
+      <nav class="header-nav">
+        <a href="#hero" class="nav-link" data-i18n="nav_home">Início</a>
+        <a href="#menu" class="nav-link" data-i18n="nav_menu">Menu</a>
+        <a href="#about" class="nav-link" data-i18n="nav_about">Sobre Nós</a>
+        <a href="#howto" class="nav-link" data-i18n="nav_order">Como Pedir</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">Contacto</a>
+      </nav>
+
+      <!-- Seletor de Idioma -->
+      <div class="language-switcher">
+        <button class="lang-btn active" data-lang="pt" title="Português (Portugal)">
+          <img src="https://flagcdn.com/w20/pt.png" alt="Português" class="lang-flag">
+        </button>
+        <button class="lang-btn" data-lang="en" title="English (Great Britain)">
+          <img src="https://flagcdn.com/w20/gb.png" alt="English" class="lang-flag">
+        </button>
+        <button class="lang-btn" data-lang="es" title="Español">
+          <img src="https://flagcdn.com/w20/es.png" alt="Español" class="lang-flag">
+        </button>
+        <button class="lang-btn" data-lang="fr" title="Français">
+          <img src="https://flagcdn.com/w20/fr.png" alt="Français" class="lang-flag">
+        </button>
+        <button class="lang-btn" data-lang="de" title="Deutsch">
+          <img src="https://flagcdn.com/w20/de.png" alt="Deutsch" class="lang-flag">
+        </button>
+        <button class="lang-btn" data-lang="ja" title="日本語">
+          <img src="https://flagcdn.com/w20/jp.png" alt="日本語" class="lang-flag">
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="section-with-bg" data-theme="auto"
+             data-bg-url="https://images.pexels.com/photos/357756/pexels-photo-357756.jpeg?auto=compress&cs=tinysrgb&w=1600">
+      <div class="section-content container" data-aos="fade-up" data-aos-duration="1100">
+        <h1 data-i18n="hero_title">
+          A arte do sushi japonês, com precisão de chef e conforto de delivery.
+        </h1>
+        <p data-i18n="hero_subtitle">
+          Peixe fresco todos os dias, arroz no ponto certo e cortes precisos.
+          O mesmo rigor de um restaurante japonês, entregue onde você estiver.
+        </p>
+
+        <!-- BOTÕES DE DELIVERY NO HERO (AGORA COM LOGOS) -->
+        <div class="cta-buttons delivery-logos-hero">
+          <a href="[LINK DO SEU RESTAURANTE NO UBER EATS]" target="_blank" class="btn delivery-logo-btn" aria-label="Pedir pela Uber Eats">
+            <img src="img/ubereats.png" alt="Uber Eats">
+          </a>
+          <a href="[LINK DO SEU RESTAURANTE NO BOLT FOOD]" target="_blank" class="btn delivery-logo-btn" aria-label="Pedir pela Bolt Food">
+            <img src="img/bolt.png" alt="Bolt Food">
+          </a>
+          <a href="[LINK DO SEU RESTAURANTE NO GLOVO]" target="_blank" class="btn delivery-logo-btn" aria-label="Pedir pela Glovo">
+            <img src="img/glovo.png" alt="Glovo">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU DESTACADO -->
+    <section id="menu" class="section-with-bg" data-theme="auto"
+             data-bg-url="https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=1600">
+      <div class="section-content container">
+        <div class="section-header" data-aos="fade-up">
+          <h2 data-i18n="menu_title">Combinações pensadas para impressionar</h2>
+          <p data-i18n="menu_subtitle">
+            Dos clássicos aos especiais da casa, escolhemos os favoritos dos nossos clientes
+            para criar experiências completas em cada pedido.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-item" data-aos="zoom-in" data-aos-delay="80">
+            <img src="https://images.pexels.com/photos/3298180/pexels-photo-3298180.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                 alt="Combinado de sushi e sashimi" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3 data-i18n="menu_item1_title">Combinado Imperial [24 peças]</h3>
+              <p data-i18n="menu_item1_desc">
+                Nigiris, sashimis e uramakis de salmão, atum e peixe branco selecionados.
+                Ideal para partilhar e provar o melhor da casa numa só bandeja.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-item" data-aos="zoom-in" data-aos-delay="160">
+            <img src="https://images.pexels.com/photos/3298180/pexels-photo-3298180.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                 alt="Temaki de salmão" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3 data-i18n="menu_item2_title">Temaki Crocante de Salmão</h3>
+              <p data-i18n="menu_item2_desc">
+                Alga crocante, salmão fresco, cream cheese e cebolinho.
+                Preparado na hora para manter textura e sabor em cada dentada.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-item" data-aos="zoom-in" data-aos-delay="240">
+            <img src="https://images.pexels.com/photos/3298180/pexels-photo-3298180.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                 alt="Hot roll especial" class="menu-item-image">
+            <div class="menu-item-content">
+              <h3 data-i18n="menu_item3_title">Hot Roll Especial da Casa</h3>
+              <p data-i18n="menu_item3_desc">
+                Uramaki empanado e frito, recheado com salmão e cream cheese,
+                servido com molho quente da casa. Perfeito para quem gosta de algo mais indulgente.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE NÓS -->
+    <section id="about" class="section-with-bg" data-theme="auto"
+             data-bg-url="https://images.pexels.com/photos/3808904/pexels-photo-3808904.jpeg?auto=compress&cs=tinysrgb&w=1600">
+      <div class="section-content container about-content">
+        <div class="about-text" data-aos="fade-right">
+          <h2 data-i18n="about_title">
+            Mais do que sushi, uma experiência japonesa em casa
+          </h2>
+          <p data-i18n="about_text_p1">
+            No <strong>[Nome do Seu Restaurante]</strong>, tratamos cada peça de sushi como um detalhe de uma obra maior.
+            Escolhemos peixes frescos, arroz de qualidade superior e trabalhamos com técnicas japonesas tradicionais
+            para garantir corte, textura e sabor no ponto.
+          </p>
+          <p data-i18n="about_text_p2">
+            A nossa cozinha é pequena em ego e grande em rigor: temperatura, tempo, sequência de preparação e
+            embalagem são pensados para que o sushi chegue à sua casa tão bem apresentado quanto sairia do balcão de um restaurante.
+          </p>
+        </div>
+        <div class="about-image" data-aos="fade-left" data-aos-delay="120">
+          <img src="https://images.pexels.com/photos/3808904/pexels-photo-3808904.jpeg?auto=compress&cs=tinysrgb&w=1600"
+               alt="Elementos orientais" class="about-image-inner">
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO PEDIR -->
+    <section id="howto" class="section-with-bg" data-theme="auto"
+             data-bg-url="https://images.pexels.com/photos/3731474/pexels-photo-3731474.jpeg?auto=compress&cs=tinysrgb&w=1600">
+      <div class="section-content container">
+        <div class="section-header" data-aos="fade-up">
+          <h2 data-i18n="how_title">Como fazer o seu pedido</h2>
+          <p data-i18n="how_subtitle">Em poucos cliques, o Japão chega à sua mesa.</p>
+        </div>
+
+        <div class="how-steps-grid">
+          <div class="step-card" data-aos="fade-up" data-aos-delay="80">
+            <div class="step-number">1</div>
+            <h3 data-i18n="how_step1_title">1. Escolha a plataforma</h3>
+            <p data-i18n="how_step1_desc">
+              Abra a app ou o site da Uber Eats ou da Bolt Food no seu telemóvel ou computador.
+            </p>
+          </div>
+          <div class="step-card" data-aos="fade-up" data-aos-delay="160">
+            <div class="step-number">2</div>
+            <h3 data-i18n="how_step2_title">2. Procure pelo nosso nome</h3>
+            <p data-i18n="how_step2_desc">
+              Pesquise por "[Nome do Seu Restaurante]" e explore o nosso menu completo,
+              com fotos e descrições detalhadas.
+            </p>
+          </div>
+          <div class="step-card" data-aos="fade-up" data-aos-delay="240">
+            <div class="step-number">3</div>
+            <h3 data-i18n="how_step3_title">3. Confirme e aguarde</h3>
+            <p data-i18n="how_step3_desc">
+              Finalize o pedido, acompanhe pela app e receba o seu sushi fresco,
+              embalado com cuidado para manter textura e temperatura.
+            </p>
+          </div>
+        </div>
+
+        <div class="app-links" data-aos="fade-up" data-aos-delay="320">
+          <a href="[LINK DO SEU RESTAURANTE NO UBER EATS]" target="_blank" class="app-logo-link">
+            <img src="img/ubereats.png" alt="Uber Eats" class="app-logo">
+          </a>
+          <a href="[LINK DO SEU RESTAURANTE NO BOLT FOOD]" target="_blank" class="app-logo-link">
+            <img src="img/bolt.png" alt="Bolt Food" class="app-logo">
+          </a>
+          <a href="[LINK DO SEU RESTAURANTE NO GLOVO]" target="_blank" class="app-logo-link">
+            <img src="img/glovo.png" alt="Glovo" class="app-logo">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO / MAPA -->
+    <section id="contact" class="section-with-bg" data-theme="auto"
+             data-bg-url="https://images.pexels.com/photos/3763816/pexels-photo-3763816.jpeg?auto=compress&cs=tinysrgb&w=1600">
+      <div class="section-content container">
+        <div class="contact-grid">
+          <div class="contact-info" data-aos="fade-right">
+            <h2 data-i18n="contact_title">Visite-nos ou faça o seu pedido para entrega</h2>
+            <p data-i18n="contact_address">
+              [Rua, número] – [Cidade], [Código Postal]<br>
+              Horário: [por ex.: Terça a Domingo, 12h–15h • 19h–23h]
+            </p>
+
+            <h3 data-i18n="contact_subtitle">Fale connosco</h3>
+            <p data-i18n="contact_details">
+              Telefone / WhatsApp: [teu número]<br>
+              Email: [teu email]<br>
+              Instagram: @[teu_instagram]
+            </p>
+            <p class="pickup-note" data-i18n="pickup_note">
+              Também pode levantar o seu pedido no nosso espaço.
+              Faça a encomenda pela Uber Eats ou Bolt Food e escolha a opção de recolha,
+              ou fale connosco diretamente para combinar.
+            </p>
+          </div>
+          <div class="map-wrapper" data-aos="fade-left" data-aos-delay="120">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3112.4045090000004!2d-9.135000000000001!3d38.722300000000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd19337f7e7f7f7f%3A0x7f7f7f7f7f7f7f7f!2sLisboa%2C%20Portugal!5e0!3m2!1spt-PT!2spt!4v1678912345678!5m2!1spt-PT!2spt"
+                    width="600" height="450" style="border:0;" allowfullscreen=""
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <p data-i18n="footer_rights">&copy; 2026 [Nome do Seu Restaurante]. Todos os direitos reservados.</p>
+      <div class="footer-links">
+        <a href="[LINK DO SEU INSTAGRAM]" target="_blank" data-i18n="footer_ig">Instagram</a>
+        <a href="[LINK DO SEU FACEBOOK]" target="_blank" data-i18n="footer_fb">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÕES FLUTUANTES DE DELIVERY (LOGOS ORIGINAIS) -->
+  <div class="floating-delivery-buttons">
+    <a href="[LINK DO SEU RESTAURANTE NO UBER EATS]" target="_blank" class="floating-btn uber" aria-label="Pedir pela Uber Eats">
+      <img
+        src="img/ubereats.png"
+        alt="Uber Eats"
+      >
+    </a>
+
+    <a href="[LINK DO SEU RESTAURANTE NO BOLT FOOD]" target="_blank" class="floating-btn bolt" aria-label="Pedir pela Bolt Food">
+      <img
+        src="img/bolt.png"
+        alt="Bolt Food"
+      >
+    </a>
+
+    <a href="[LINK DO SEU RESTAURANTE NO GLOVO]" target="_blank" class="floating-btn glovo" aria-label="Pedir pela Glovo">
+      <img
+        src="img/glovo.png"
+        alt="Glovo"
+      >
+    </a>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
